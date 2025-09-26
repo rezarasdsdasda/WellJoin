@@ -1,0 +1,4 @@
+name: WellJoin
+version: '1.0'
+main: ru.welldev.WellJoin
+api-version: '1.16'

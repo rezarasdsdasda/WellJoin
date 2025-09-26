@@ -1,0 +1,22 @@
+join:
+  enabled: true
+  message: "&6Привет, %player%! Добро пожаловать на сервер!"
+  log-to-console: true
+
+  title:
+    enabled: true
+    text: "&aДобро пожаловать!"
+    subtitle: "&e%player%, приятной игры!"
+
+  actionbar:
+    enabled: true
+    message: "&bДобро пожаловать на сервер!"
+
+  item:
+    enabled: true
+    give-type: "FIRST_JOIN"
+    #ALWAYS - Всегда выдавать
+    #FIRST_JOIN - Только при первом входе
+    #NEVER - Никогда не выдавать
+    material: "DIAMOND"
+    amount: 3

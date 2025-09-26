@@ -1,0 +1,4 @@
+name: WellJoin
+version: '${project.version}'
+main: ru.welldev.WellJoin
+api-version: '1.16'
